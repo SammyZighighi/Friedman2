@@ -1,0 +1,17 @@
+Package: Friedman
+Title: Simplified Friedman Rank Sum Test Analysis
+Version: 1.0.0
+Authors@R: person("Sammy", "Zighighi",
+    email = "sammy.zighighi@gmail.com",
+    role = c("aut", "cre"))
+Description: Provides tools for conducting Friedman rank sum
+    tests, calculating descriptive statistics and effect sizes,
+    performing pairwise comparisons, and visualizing related
+    groups through a simplified statistical workflow.
+Depends: R (>= 4.0.0)
+Imports:
+    stats,
+    graphics
+License: GPL-3
+Encoding: UTF-8
+RoxygenNote: 7.3.2
