@@ -50,8 +50,6 @@ An internal validation function checks the input data before analysis.
 
 ## Documentation
 
-Use the R help system to access function documentation.
-
 ```r
 ?friedman_report
 ?friedman_summary
